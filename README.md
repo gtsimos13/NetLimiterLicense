@@ -9,5 +9,7 @@ How to use:
 * <img width="652" height="882" alt="image" src="https://github.com/user-attachments/assets/61f62962-1753-4845-a133-09fe92815f5e" />
 
 * Restart the Net Limit Service
+* <img width="402" height="532" alt="image" src="https://github.com/user-attachments/assets/c35531c1-8672-4723-a1fe-89256de69c1c" />
+
 
 
